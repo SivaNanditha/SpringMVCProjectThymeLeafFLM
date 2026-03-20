@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th= "http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+</head>
+<body>
+<h1>Hi <span th:text = "${name}"></span> Welcome to JFS Project Sessions</h1>
+<h1 th:text = "${name}"></h1>
+
+<form th:action ="@{/submit}"th:object = "${user}" method = "post">
+name : <input type = "text" th:field =  "*{name}">
+Password : <input type = "password" th:field = "*{password}">
+<input type = "submit" value = "Submit">
+
+</form>
+</body>
+</html>
+
+
+<!-- below is if we dont use model class -->
+
+<!-- <!DOCTYPE html>
+<html xmlns:th= "http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+</head>
+<body>
+<h1>Hi <span th:text = "${name}"></span> Welcome to JFS Project Sessions</h1>
+<h1 th:text = "${name}"></h1>
+
+<form th:action ="@{/submit}" method = "post">
+name : <input type = "text" name = "name">
+Password : <input type = "password" name ="password">
+<input type = "submit" value = "Submit">
+
+</form>
+</body>
+</html> -->
